@@ -4,6 +4,11 @@ Catálogo interno de agentes do Devin e do kit que ajuda qualquer área a criá-
 
 > **Mantenha este repositório privado.** Ele guarda informações internas, como conta da AWS e Workgroup. Nunca inclua senhas, tokens, dados de clientes ou bases.
 
+**Comece por aqui:**
+- 📘 [Guia de criação de agentes no Devin](plugins/kit-criacao/skills/criar-agente/references/guia_criacao.md): a documentação completa. Quem não é da área técnica lê só a seção 0.
+- 💡 [Exemplos por área](plugins/kit-criacao/skills/criar-agente/references/exemplos.md)
+- ⚙️ [Valores padrão da empresa](plugins/kit-criacao/skills/criar-agente/references/valores_padrao.md), para o time de dados preencher
+
 ## O que há aqui
 
 | Pasta | Conteúdo |
