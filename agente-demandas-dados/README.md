@@ -54,6 +54,7 @@ Agente do Copilot Studio que registra os pedidos feitos ao time de dados. Ele en
 | [documentacao/modelo-pagina.md](documentacao/modelo-pagina.md) | Modelo da página com o Briefing |
 | [docs/valoracao.md](docs/valoracao.md) | Regras de cálculo e exemplo |
 | [docs/fluxo-completo.md](docs/fluxo-completo.md) | **Comece aqui:** o desenho do processo inteiro |
+| [docs/ferramentas.md](docs/ferramentas.md) | Qual ferramenta usar em cada passo e a ordem para montar |
 | [docs/etapas-4-a-7.md](docs/etapas-4-a-7.md) | Desenvolvimento, validação, implantação e resultado |
 | [docs/complexidade.md](docs/complexidade.md) | Critérios e classificação da complexidade |
 | [docs/acompanhamento.md](docs/acompanhamento.md) | Onde cada público acompanha a evolução |
