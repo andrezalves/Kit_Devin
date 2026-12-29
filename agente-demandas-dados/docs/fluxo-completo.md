@@ -2,26 +2,26 @@
 
 ```mermaid
 flowchart TD
-    A[1. Briefing: solicitante registra no agente] --> B{Valoração e especificação completas?}
+    A[Etapa 1: Briefing: solicitante registra no agente] --> B{Valoração e especificação completas?}
     B -- Não --> A
     B -- Sim --> C[Para decidir]
     C --> D{Reunião no início da release}
-    D -- Falta investigar --> E[2. Discovery: analista e Devin]
+    D -- Falta investigar --> E[Etapa 2: Discovery: analista e Devin]
     E --> C
     D -- Agora não --> C
     D -- Não será feita --> R[Renúncia]
-    D -- Entra na release --> F[3. Definição do escopo]
+    D -- Entra na release --> F[Etapa 3: Definição do escopo]
     F --> G{Analista valida}
     G -- Ajustar --> F
     G -- Sim --> H{Solicitante aceita o escopo e a lista de homologação}
     H -- Pede ajuste --> F
-    H -- Sim --> I[4. Desenvolvimento e teste interno]
-    I --> J{5. Time que pediu homologa}
+    H -- Sim --> I[Etapa 4: Desenvolvimento e teste interno]
+    I --> J{Etapa 5: Time que pediu homologa}
     J -- Não passou --> I
     J -- Sem resposta em 10 dias úteis --> S[Suspensa]
     S --> C
-    J -- Passou --> K[6. Implantação e sustentação]
-    K --> L[7. Resultado em 30 dias]
+    J -- Passou --> K[Etapa 6: Implantação e sustentação]
+    K --> L[Etapa 7: Resultado em 30 dias]
     L --> M[Concluída]
     H -. Mudança depois do aceite .-> N[Novo registro como Melhoria]
     J -. Quero diferente .-> N
